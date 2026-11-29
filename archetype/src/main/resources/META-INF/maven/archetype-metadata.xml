@@ -1,0 +1,58 @@
+<archetype-descriptor xmlns="http://maven.apache.org/plugin-tools/archetype-descriptor/1.0.0"
+                       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                       xsi:schemaLocation="http://maven.apache.org/plugin-tools/archetype-descriptor/1.0.0 http://maven.apache.org/xsd/archetype-descriptor-1.0.0.xsd"
+                       name="java-modular-monolith-archetype">
+    <fileSets>
+        <fileSet filtered="true" packaged="true" encoding="UTF-8">
+            <directory>src/main/java</directory>
+            <includes>
+                <include>**/*.java</include>
+            </includes>
+        </fileSet>
+        <fileSet filtered="true" packaged="true" encoding="UTF-8">
+            <directory>src/test/java</directory>
+            <includes>
+                <include>**/*.java</include>
+            </includes>
+        </fileSet>
+        <fileSet filtered="true" encoding="UTF-8">
+            <directory>src/main/resources</directory>
+            <includes>
+                <include>**/*.yml</include>
+                <include>**/*.xml</include>
+            </includes>
+        </fileSet>
+        <fileSet filtered="false" encoding="UTF-8">
+            <directory></directory>
+            <includes>
+                <include>Dockerfile</include>
+                <include>docker-compose.h2.yml</include>
+                <include>docker-compose.mysql.yml</include>
+                <include>docker-compose.postgresql.yml</include>
+                <include>.gitignore</include>
+                <include>LICENSE</include>
+                <include>CODE_OF_CONDUCT.md</include>
+                <include>CONTRIBUTING.md</include>
+                <include>SECURITY.md</include>
+            </includes>
+        </fileSet>
+        <fileSet filtered="true" encoding="UTF-8">
+            <directory></directory>
+            <includes>
+                <include>README.md</include>
+            </includes>
+        </fileSet>
+        <fileSet filtered="false" encoding="UTF-8">
+            <directory>.github</directory>
+            <includes>
+                <include>**/*.yml</include>
+            </includes>
+        </fileSet>
+        <fileSet filtered="false" encoding="UTF-8">
+            <directory>docs</directory>
+            <includes>
+                <include>**/*.md</include>
+            </includes>
+        </fileSet>
+    </fileSets>
+</archetype-descriptor>

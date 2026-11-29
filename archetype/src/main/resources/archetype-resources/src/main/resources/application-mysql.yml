@@ -1,0 +1,12 @@
+#set( $symbol_dollar = '$' )
+spring:
+  datasource:
+    url: jdbc:mysql://${symbol_dollar}{DB_HOST:localhost}:${symbol_dollar}{DB_PORT:3306}/${symbol_dollar}{DB_NAME:${artifactId}}?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: ${symbol_dollar}{DB_USERNAME:root}
+    password: ${symbol_dollar}{DB_PASSWORD:root}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    database-platform: org.hibernate.dialect.MySQLDialect

@@ -1,0 +1,12 @@
+#set( $symbol_dollar = '$' )
+spring:
+  datasource:
+    url: jdbc:postgresql://${symbol_dollar}{DB_HOST:localhost}:${symbol_dollar}{DB_PORT:5432}/${symbol_dollar}{DB_NAME:${artifactId}}
+    driver-class-name: org.postgresql.Driver
+    username: ${symbol_dollar}{DB_USERNAME:postgres}
+    password: ${symbol_dollar}{DB_PASSWORD:postgres}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    database-platform: org.hibernate.dialect.PostgreSQLDialect

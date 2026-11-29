@@ -9,9 +9,6 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
 
 import java.util.stream.Collectors;
 
-/**
- * Centralized exception handling, matching the NestJS template's http-exceptions.filter.ts.
- */
 @RestControllerAdvice
 public class GlobalExceptionHandler {
 

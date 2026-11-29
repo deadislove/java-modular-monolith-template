@@ -1,9 +1,9 @@
 # Operation
 
 Procedures for running and supporting the service once it's deployed. For
-*why* the system behaves a certain way, see [`technical/`](../technical/).
-For vulnerability reporting, see [`SECURITY.md`](../../SECURITY.md) at the
-repo root, not here.
+why the system behaves a certain way, see [`technical/`](../technical/).
+Vulnerability reporting lives in [`SECURITY.md`](../../SECURITY.md) at the
+repo root.
 
 This template doesn't ship a real deployment target (no Kubernetes
 manifests, no cloud infra) — the sections below separate what actually

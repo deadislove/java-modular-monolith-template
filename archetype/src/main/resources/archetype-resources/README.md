@@ -2,9 +2,9 @@
 # ${artifactId}
 
 A Modular Monolith service generated from `java-modular-monolith-template`:
-feature packages, deliberately *without* Clean Architecture or full DDD
-layering. See [`docs/technical/`](docs/technical/) for the architecture
-philosophy, diagrams, and the checklist for adding a new feature package.
+feature packages, no Clean Architecture or full DDD layering. See
+[`docs/technical/`](docs/technical/) for the architecture philosophy,
+diagrams, and the checklist for adding a new feature package.
 
 ${symbol_pound}${symbol_pound} Project Structure
 

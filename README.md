@@ -1,11 +1,11 @@
 # java-modular-monolith-template
 
-A pragmatic Spring Boot starting point for new projects: **Modular Monolith**
-with feature packages, deliberately *without* Clean Architecture or full DDD
-layering. It is the Java counterpart to a NestJS modular-monolith template —
-see `specs/future/spec_initial.md` for the full design rationale.
+A Spring Boot starting point for new projects: **Modular Monolith** with
+feature packages, no Clean Architecture or full DDD layering. Java
+counterpart to a NestJS modular-monolith template — see
+`specs/future/spec_initial.md` for the design rationale.
 
-Good fit for: new project kickoffs, PoC/demo apps, teams that want some
+Good fit for new project kickoffs, PoC/demo apps, and teams that want some
 structure without paying for Clean/Hexagonal/Onion architecture up front.
 
 ## Design Principles

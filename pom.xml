@@ -15,7 +15,7 @@
     <artifactId>java-modular-monolith-template</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>java-modular-monolith-template</name>
-    <description>Modular Monolith template (Spring Boot) - feature-package based, deliberately without Clean Architecture/DDD layering</description>
+    <description>Modular Monolith template (Spring Boot) - feature packages, no Clean Architecture/DDD layering</description>
 
     <properties>
         <java.version>21</java.version>

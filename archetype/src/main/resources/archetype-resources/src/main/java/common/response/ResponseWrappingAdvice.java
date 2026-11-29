@@ -10,9 +10,8 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
 import org.springframework.web.servlet.mvc.method.annotation.ResponseBodyAdvice;
 
 /**
- * Wraps every controller response in {@link ApiResponse}, matching the NestJS
- * template's response.interceptor.ts. Actuator/Swagger/H2-console paths and
- * already-wrapped bodies are passed through untouched.
+ * Wraps every controller response in {@link ApiResponse}. Actuator/Swagger/
+ * H2-console paths and already-wrapped bodies pass through untouched.
  */
 @RestControllerAdvice
 public class ResponseWrappingAdvice implements ResponseBodyAdvice<Object> {

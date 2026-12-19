@@ -9,9 +9,8 @@ import org.springframework.stereotype.Component;
 import java.util.List;
 
 /**
- * Thin layer in front of UserController: adds uniform logging around UserService calls.
- * Optional per this template's design — simple CRUD (see ProductController) can skip it
- * and call the Service directly.
+ * Sits between UserController and UserService to add uniform logging.
+ * Optional — ProductController skips this and calls its Service directly.
  */
 @Component
 public class UserFacade {

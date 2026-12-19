@@ -5,8 +5,7 @@ import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Component;
 
 /**
- * Thin wrapper around SLF4J so call sites share a uniform log format,
- * matching the NestJS template's common/logger.
+ * Thin wrapper around SLF4J so call sites share a uniform log format.
  */
 @Component
 public class LoggerService {

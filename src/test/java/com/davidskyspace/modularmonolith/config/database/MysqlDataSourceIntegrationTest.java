@@ -2,6 +2,7 @@ package com.davidskyspace.modularmonolith.config.database;
 
 import com.davidskyspace.modularmonolith.modules.user.UserEntity;
 import com.davidskyspace.modularmonolith.modules.user.UserRepository;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -18,6 +19,7 @@ import static org.assertj.core.api.Assertions.assertThat;
  * Verifies the "mysql" profile's DataSource factory (MysqlDataSourceConfig) actually
  * connects and persists against a real MySQL instance. Requires a local Docker daemon.
  */
+@Tag("integration")
 @SpringBootTest
 @ActiveProfiles("mysql")
 @Testcontainers

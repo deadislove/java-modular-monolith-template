@@ -1,14 +1,13 @@
 # Business Domain Know-How
 
-This is where the *why* lives — the knowledge a new engineer needs before
-they can reason about what `modules/user` or `modules/product` are actually
-for. If it's about how the code is structured, it belongs in
-[`technical/`](../technical/) instead. If it's about running/deploying, see
+The knowledge a new engineer needs before they can reason about what
+`modules/user` or `modules/product` are actually for — the business side,
+not the code structure. Code structure belongs in
+[`technical/`](../technical/); running/deploying belongs in
 [`operation/`](../operation/).
 
-The rule of thumb: if you'd explain it to a new PM the same way you'd
-explain it to a new engineer, it's a business doc. If you'd only explain it
-to the engineer, it's technical.
+Rule of thumb: if you'd explain it the same way to a PM and an engineer,
+it's a business doc. If only the engineer needs it, it's technical.
 
 ## Suggested Structure
 
@@ -74,5 +73,5 @@ Example shape for a future `order` module:
   itself.
 - Link to the relevant `modules/<name>` package and, where useful, to the
   specific DTO/validation annotation that encodes the rule.
-- When a business rule and the code visibly disagree, that's a bug report,
-  not a docs problem — fix the code or fix the doc, don't let them drift.
+- If a business rule and the code visibly disagree, fix whichever one is
+  wrong — don't let them drift apart.

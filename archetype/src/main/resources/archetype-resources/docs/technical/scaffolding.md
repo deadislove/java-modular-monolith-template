@@ -1,9 +1,9 @@
 # Scaffolding a New Project From This Template
 
-There are two ways to turn this template into a new, real project. Both
-produce a working Spring Boot app with the same `common/`/`config/`/`modules/`
-structure — they differ in *how* you invoke them and in a couple of details
-around renaming. Use the comparison in §3 to pick one.
+Two ways to turn this template into a new, real project. Both produce a
+working Spring Boot app with the same `common/`/`config/`/`modules/`
+structure; they differ in how you invoke them and in a couple of details
+around renaming. See §3 for a comparison.
 
 ## 1. `scripts/new-project.sh` (shell script)
 
@@ -137,13 +137,13 @@ them from `src/` — see "Keeping the Archetype in Sync" below), so the
 | `.github/`, `docs/` | copied, unmodified | copied, unmodified |
 | `specs/` | excluded | excluded (never part of `archetype-resources/`) |
 
-The main-class naming difference is a deliberate Maven Archetype convention,
-not an oversight: archetype file *names* can be templated with literal
-placeholders like `__rootArtifactId__`, but that performs a raw string
-substitution into the filename — an artifactId with a hyphen in it
+This is a standard Maven Archetype convention, not something specific to
+this repo: archetype file *names* can be templated with literal
+placeholders like `__rootArtifactId__`, but that's a raw string
+substitution into the filename, and an artifactId with a hyphen in it
 (`inventory-service`) would produce an invalid Java identifier
-(`inventory-serviceApplication`), so this archetype (like most real-world
-Spring Boot archetypes) keeps the class name fixed as `Application`/
+(`inventory-serviceApplication`). So this archetype, like most real-world
+Spring Boot archetypes, keeps the class name fixed as `Application`/
 `ApplicationTests` instead.
 
 ### Keeping the Archetype in Sync

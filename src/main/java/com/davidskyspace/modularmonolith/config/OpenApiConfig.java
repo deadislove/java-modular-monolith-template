@@ -14,7 +14,7 @@ public class OpenApiConfig {
     public OpenAPI openApi() {
         return new OpenAPI().info(new Info()
                 .title("java-modular-monolith-template API")
-                .description("Modular Monolith template (Spring Boot) — feature-package based, deliberately without Clean Architecture/DDD layering")
+                .description("Modular Monolith template (Spring Boot) — feature packages, no Clean Architecture/DDD layering")
                 .version("v0.0.1")
                 .contact(new Contact().name("Ta-Wei Lin")
                         .url("https://www.linkedin.com/in/da-wei-lin-689a35107/"))
